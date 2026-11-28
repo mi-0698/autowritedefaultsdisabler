@@ -1,0 +1,29 @@
+{
+  "name": "AutoWriteDefaultsDisabler",
+  "id": "com.mi-0698.autowritedefaultsdisabler",
+  "url": "https://mi-0698.github.io/autowritedefaultsdisabler/index.json",
+  "author": "mi00",
+  "packages": {
+    "com.mi-0698.autowritedefaultsdisabler": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.mi-0698.autowritedefaultsdisabler",
+          "version": "1.0.0",
+          "displayName": "AutoWriteDefaultsDisabler",
+          "description": "",
+          "unity": "2022.3",
+          "license": "MIT",
+          "author": {
+            "name": "mi00",
+            "url": "https://github.com/mi-0698"
+          },
+          "keywords": [],
+          "dependencies": {},
+          "vpmDependencies": {},
+          "url": "https://github.com/mi-0698/autowritedefaultsdisabler/releases/download/v1.0.0/com.mi-0698.autowritedefaultsdisabler-1.0.0.zip",
+          "zipSHA256": "7292aefda13d85ad7426379f34188112a64e243b02b8abea1ab02f005001733d"
+        }
+      }
+    }
+  }
+}

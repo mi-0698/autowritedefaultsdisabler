@@ -1,6 +1,6 @@
 # AutoWriteDefaultsDisabler
 
-Unity / VRChat tool package.
+アニメーターのWriteDefaultsの初期設定を変更します。
 
 ## Package Info
 - **Package Name**: `com.mi-0698.autowritedefaultsdisabler`

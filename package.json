@@ -1,8 +1,8 @@
 {
   "name": "com.mi-0698.autowritedefaultsdisabler",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "AutoWriteDefaultsDisabler",
-  "description": "",
+  "description": "アニメーターのWriteDefaultsの初期設定を変更します。",
   "unity": "2022.3",
   "license": "MIT",
   "author": {
